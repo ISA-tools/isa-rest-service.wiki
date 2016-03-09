@@ -2,17 +2,17 @@
 
 Basically to test directly, make sure you've got the right prereqs installed:
 
-`pip install -r requirements.txt`
-in `isarestapi/config.py` set `UPLOAD_FOLDER` to somewhere sensible (e.g. `/tmp/` - it stores just temporary files for
-the conversion.
+Run `pip install -r requirements.txt`
+
+In `config.py` set `UPLOAD_FOLDER` to somewhere sensible (e.g. `/tmp/` - it stores just temporary files for the conversion.
 
 then:
 
-`python app.py` to start flask's embedded server, and browse. 
+`python isarest.py` to start flask's embedded server, and browse. 
 `localhost:5000/api/spec.html` for swagger UI (Swagger documentation not yet complete)
 `localhost:5000/api/spec.json` for swagger JSON
 
-or load into PyCharm and play with the test_rest_api.py tests
+or load into PyCharm and play with the tests.py tests
 
 ## Convert ISA-Tab to JSON
 ### `POST /api/v1/convert/tab-to-json`
