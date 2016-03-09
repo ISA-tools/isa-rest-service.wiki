@@ -1,6 +1,6 @@
 # Usage
 
-Basically to test directly, make sure you've got the right prereqs installed:
+Basically to test directly, make sure you've got the right prerequisites installed:
 
 Run `pip install -r requirements.txt`
 
@@ -12,7 +12,7 @@ then:
 `localhost:5000/api/spec.html` for swagger UI (Swagger documentation not yet complete)
 `localhost:5000/api/spec.json` for swagger JSON
 
-or load into PyCharm and play with the tests.py tests
+or load into PyCharm and play with the `tests.py` tests
 
 ## Convert ISA-Tab to JSON
 ### `POST /api/v1/convert/tab-to-json`
