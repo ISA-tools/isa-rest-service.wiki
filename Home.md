@@ -1,5 +1,7 @@
 # Usage
 
+*Requires: Python 3.4 or 3.5; additionally Java 1.6+ for validator and SRA conversion*
+
 Basically to test directly, make sure you've got the right prerequisites installed:
 
 Run `pip install -r requirements.txt`
