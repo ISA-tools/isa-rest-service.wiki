@@ -14,7 +14,15 @@ then:
 `localhost:5000/api/spec.html` for swagger UI (Swagger documentation not yet complete)
 `localhost:5000/api/spec.json` for swagger JSON
 
-or load into PyCharm and play with the `tests.py` tests
+We have included a simple REST client to go with the service. You can find it in `isarest_client`. To use it, you can do something like to convert a ZIP file containing ISA tab files into an ISA JSON file:
+
+    from isarest_client import IsaRestClient
+    client = IsaRestClient(dl_folder='tmp/')
+    returned_file_path = client.convert_tab_to_json(open('testdata/BII-S-3.zip', 'rb').read())
+
+If all went well, this call should return an absolute path to the returned JSON file in your local file system (inside `dl_folder`, in this case `tmp/`).
+
+You can also load the project directly into something like PyCharm and play with the `tests.py` tests.
 
 ## Convert ISA-Tab to JSON
 ### `POST /api/v1/convert/tab-to-json`
