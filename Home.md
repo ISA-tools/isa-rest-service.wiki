@@ -53,3 +53,16 @@ You can also load the project directly into something like PyCharm and play with
 | Consumes              | Produces              | Description    |
 | --------------------- |:---------------------:| -------------- |
 | `application/zip    ` | `application/json`    |  Takes a zip file containing a collection of ISA tab `.txt` files, converts and returns a single CEDAR JSON. Returns 200 OK if succeeded.|
+
+## Validate ISA tab
+### `POST /api/v1/validate/isatab`
+| Consumes              | Produces              | Description    |
+| --------------------- |:---------------------:| -------------- |
+| `application/zip    ` | `application/json`    |  Takes a zip file containing a collection of ISA tab `.txt` files, runs the validator, and returns a validation report in JSON. Returns 200 OK if succeeded.|
+
+## Validate ISA JSON
+### `POST /api/v1/validate/json`
+| Consumes              | Produces              | Description    |
+| --------------------- |:---------------------:| -------------- |
+| `application/json    ` | `application/json`    |  Takes a ISA JSON file, runs the validator, and returns a validation report in JSON. Returns 200 OK if succeeded.|
+
