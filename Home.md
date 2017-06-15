@@ -1,6 +1,6 @@
 # Usage
 
-*Requires: Python 3.4 or 3.5; additionally Java 1.6+ for validator and SRA conversion*
+*Requires: Python 3.4 or 3.5 and `isatools` v0.8+ installed via pip
 
 Basically to test directly, make sure you've got the right prerequisites installed:
 
@@ -13,6 +13,8 @@ then:
 `python isarest.py` to start flask's embedded server, and browse. 
 `localhost:5000/api/spec.html` for swagger UI (Swagger documentation not yet complete)
 `localhost:5000/api/spec.json` for swagger JSON
+
+For deployment to a production Web server, follow this documentation http://flask.pocoo.org/docs/0.12/deploying/mod_wsgi/
 
 We have included a simple REST client to go with the service. You can find it in `isarest_client`. To use it, you can do something like to convert a ZIP file containing ISA tab files into an ISA JSON file:
 
