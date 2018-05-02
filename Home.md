@@ -1,5 +1,14 @@
 # Usage
 
+### With Docker
+
+```
+docker build -t isarest:latest .
+docker run -d -p 5000:5000 isarest
+```
+
+With Python 3
+
 *Requires: Python 3.4 or 3.5 and `isatools` v0.8+ installed via pip
 
 Basically to test directly, make sure you've got the right prerequisites installed:
