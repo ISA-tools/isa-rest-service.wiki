@@ -83,7 +83,7 @@ You can also load the project directly into something like PyCharm and play with
 ### `POST /api/v1/create/json`
 | Consumes              | Produces              | Description    |
 | --------------------- |:---------------------:| -------------- |
-| `application/json    ` | `application/json`    |  Takes a ISA Study Design JSON file and runs the Create function to generate a fully fledged ISA JSON documet. Returns 200 OK if succeeded.|
+| `application/json    ` | `application/json`    |  Takes a ISA Study Design JSON file and runs the Create function to generate a fully fledged ISA JSON document. Returns 200 OK if succeeded.|
 
 
 
