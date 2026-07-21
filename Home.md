@@ -77,3 +77,15 @@ You can also load the project directly into something like PyCharm and play with
 | --------------------- |:---------------------:| -------------- |
 | `application/json    ` | `application/json`    |  Takes a ISA JSON file, runs the validator, and returns a validation report in JSON. Returns 200 OK if succeeded.|
 
+
+
+## Create ISA JSON
+### `POST /api/v1/create/json`
+| Consumes              | Produces              | Description    |
+| --------------------- |:---------------------:| -------------- |
+| `application/json    ` | `application/json`    |  Takes a ISA Study Design JSON file and runs the Create function to generate a fully fledged ISA JSON documet. Returns 200 OK if succeeded.|
+
+
+
+
+
